@@ -1,0 +1,26 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AddTodo > コンポーネントのスナップショットが一致する 1`] = `
+<div>
+  <form
+    class="mb-6"
+  >
+    <div
+      class="flex gap-2"
+    >
+      <input
+        class="text-gray-800 flex-1 px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+        placeholder="新しいTODOを入力..."
+        type="text"
+        value=""
+      />
+      <button
+        class="px-6 py-2 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition-colors font-medium"
+        type="submit"
+      >
+        追加
+      </button>
+    </div>
+  </form>
+</div>
+`;

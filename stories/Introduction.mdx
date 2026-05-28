@@ -1,0 +1,29 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="はじめに/Introduction" />
+
+# Storybook へようこそ
+
+このプロジェクトでは **Storybook** を使って、UI コンポーネントをアプリ全体から切り離して確認できます。
+
+## このプロジェクトでの使い方
+
+1. ターミナルで `npm run storybook` を実行
+2. ブラウザで http://localhost:6006 を開く
+3. 左サイドバーからコンポーネントのストーリーを選択
+
+## 学習用ドキュメント
+
+詳しい説明はリポジトリ内のガイドを参照してください。
+
+- `test/STORYBOOK_GUIDE.md` … 使い方・用語・トラブルシューティング
+
+## ストーリーの場所
+
+| ファイル | 内容 |
+|---------|------|
+| `components/*.stories.tsx` | 各 UI コンポーネントのストーリー |
+| `.storybook/withReduxProvider.tsx` | Redux 用デコレータ |
+| `.storybook/preview.tsx` | 全ストーリー共通の設定 |
+
+左メニューの **Components** から各コンポーネントを開いてみてください。
